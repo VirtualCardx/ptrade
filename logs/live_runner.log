@@ -1,0 +1,359 @@
+2026-05-16 19:03:52 INFO ptrade.live - [0] 启动 Live Runner (模式: DRY-RUN) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\dry_run_state.db
+2026-05-16 19:03:52 INFO ptrade.live -     当前运行在沙盒状态库和 dry-run 下单拦截模式。
+2026-05-16 19:03:55 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-16 19:03:55 INFO ptrade.live -     本地状态: FLAT, 交易所仓位: FLAT, 挂单数: 0
+2026-05-16 19:03:55 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-16 19:03:55 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 04:00:00+00:00，本地 last=0
+2026-05-16 19:03:55 INFO ptrade.live - [4] 运行策略引擎...
+2026-05-16 19:03:55 INFO ptrade.live -     - Close: 78401.9000
+2026-05-16 19:03:55 INFO ptrade.live -     - EMA: 80173.4211
+2026-05-16 19:03:55 INFO ptrade.live -     - ADX: 25.58
+2026-05-16 19:03:55 INFO ptrade.live -     - Signal: 0
+2026-05-16 19:03:55 INFO ptrade.live -     当前空仓且无信号。
+2026-05-16 19:03:55 INFO ptrade.live - [5] 周期运行完毕: flat_no_signal
+2026-05-16 19:07:30 INFO ptrade.live - [0] 启动 Live Runner (模式: DRY-RUN) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\dry_run_state.db
+2026-05-16 19:07:30 INFO ptrade.live -     当前运行在沙盒状态库和 dry-run 下单拦截模式。
+2026-05-16 19:07:33 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-16 19:07:34 INFO ptrade.live -     本地状态: FLAT, 交易所仓位: FLAT, 挂单数: 0
+2026-05-16 19:07:34 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-16 19:07:34 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 04:00:00+00:00，本地 last=1778904000000
+2026-05-16 19:07:34 INFO ptrade.live - [4] 当前 K 线已处理，安全跳过。
+2026-05-16 19:10:30 INFO ptrade.live - [0] 启动 Live Runner (模式: DRY-RUN) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\dry_run_state.db
+2026-05-16 19:10:30 INFO ptrade.live -     当前运行在沙盒状态库和 dry-run 下单拦截模式。
+2026-05-16 19:10:33 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-16 19:10:33 INFO ptrade.live -     本地状态: FLAT, 交易所仓位: FLAT, 挂单数: 0
+2026-05-16 19:10:33 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-16 19:10:34 WARNING ptrade.live -     [DRY RUN] 强制覆盖最后一根信号为: 1
+2026-05-16 19:10:34 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 04:00:00+00:00，本地 last=1778904000000
+2026-05-16 19:10:34 INFO ptrade.live - [4] 当前 K 线已处理，安全跳过。
+2026-05-16 19:10:41 INFO ptrade.live - [0] 启动 Live Runner (模式: DRY-RUN) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\dry_run_force_state.db
+2026-05-16 19:10:41 INFO ptrade.live -     当前运行在沙盒状态库和 dry-run 下单拦截模式。
+2026-05-16 19:10:44 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-16 19:10:44 INFO ptrade.live -     本地状态: FLAT, 交易所仓位: FLAT, 挂单数: 0
+2026-05-16 19:10:44 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-16 19:10:44 WARNING ptrade.live -     [DRY RUN] 强制覆盖最后一根信号为: 1
+2026-05-16 19:10:44 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 04:00:00+00:00，本地 last=0
+2026-05-16 19:10:44 INFO ptrade.live - [4] 运行策略引擎...
+2026-05-16 19:10:44 INFO ptrade.live -     - Close: 78401.9000
+2026-05-16 19:10:44 INFO ptrade.live -     - EMA: 80173.4211
+2026-05-16 19:10:44 INFO ptrade.live -     - ADX: 25.58
+2026-05-16 19:10:44 INFO ptrade.live -     - Signal: 1
+2026-05-16 19:10:44 INFO ptrade.live -     状态管理器更新: FLAT -> LONG
+2026-05-16 19:10:44 INFO ptrade.live - [5] 周期运行完毕: entered_position
+2026-05-16 19:11:35 INFO ptrade.live - [0] 启动 Live Runner (模式: DRY-RUN) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\dry_run_force_state.db
+2026-05-16 19:11:35 INFO ptrade.live -     当前运行在沙盒状态库和 dry-run 下单拦截模式。
+2026-05-16 19:11:38 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-16 19:11:39 INFO ptrade.live -     本地状态: LONG, 交易所仓位: FLAT, 挂单数: 0
+2026-05-16 19:11:39 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-16 19:11:39 WARNING ptrade.live -     [DRY RUN] 强制覆盖最后一根信号为: 1
+2026-05-16 19:11:39 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 04:00:00+00:00，本地 last=1778904000000
+2026-05-16 19:11:39 INFO ptrade.live - [4] 当前 K 线已处理，安全跳过。
+2026-05-16 19:11:54 INFO ptrade.live - [0] 启动 Live Runner (模式: DRY-RUN) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\dry_run_force_state.db
+2026-05-16 19:11:54 INFO ptrade.live -     当前运行在沙盒状态库和 dry-run 下单拦截模式。
+2026-05-16 19:11:57 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-16 19:11:57 INFO ptrade.live -     本地状态: FLAT, 交易所仓位: FLAT, 挂单数: 0
+2026-05-16 19:11:57 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-16 19:11:58 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 04:00:00+00:00，本地 last=1778904000000
+2026-05-16 19:11:58 INFO ptrade.live - [4] 当前 K 线已处理，安全跳过。
+2026-05-16 19:13:51 INFO ptrade.live - [0] 启动 Live Runner (模式: DRY-RUN) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\dry_run_force2_state.db
+2026-05-16 19:13:51 INFO ptrade.live -     当前运行在沙盒状态库和 dry-run 下单拦截模式。
+2026-05-16 19:13:54 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-16 19:13:55 INFO ptrade.live -     本地状态: FLAT, 交易所仓位: FLAT, 挂单数: 0
+2026-05-16 19:13:55 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-16 19:13:55 WARNING ptrade.live -     [DRY RUN] 强制覆盖最后一根信号为: 1
+2026-05-16 19:13:55 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 04:00:00+00:00，本地 last=0
+2026-05-16 19:13:55 WARNING ptrade.live -     [DRY RUN] 强制处理当前 K 线，忽略 last_kline_ts 幂等保护。
+2026-05-16 19:13:55 INFO ptrade.live - [4] 运行策略引擎...
+2026-05-16 19:13:55 INFO ptrade.live -     - Close: 78401.9000
+2026-05-16 19:13:55 INFO ptrade.live -     - EMA: 80173.4211
+2026-05-16 19:13:55 INFO ptrade.live -     - ADX: 25.58
+2026-05-16 19:13:55 INFO ptrade.live -     - Signal: 1
+2026-05-16 19:13:55 INFO ptrade.live -     状态管理器更新: FLAT -> LONG
+2026-05-16 19:13:55 INFO ptrade.live - [5] 周期运行完毕: entered_position
+2026-05-16 19:13:58 INFO ptrade.live - [0] 启动 Live Runner (模式: DRY-RUN) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\dry_run_force2_state.db
+2026-05-16 19:13:58 INFO ptrade.live -     当前运行在沙盒状态库和 dry-run 下单拦截模式。
+2026-05-16 19:14:01 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-16 19:14:01 INFO ptrade.live -     本地状态: LONG, 交易所仓位: FLAT, 挂单数: 0
+2026-05-16 19:14:01 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-16 19:14:02 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 04:00:00+00:00，本地 last=1778904000000
+2026-05-16 19:14:02 INFO ptrade.live - [4] 当前 K 线已处理，安全跳过。
+2026-05-16 19:15:01 INFO ptrade.live - [0] 启动 Live Runner (模式: DRY-RUN) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\dry_run_force2_state.db
+2026-05-16 19:15:01 INFO ptrade.live -     当前运行在沙盒状态库和 dry-run 下单拦截模式。
+2026-05-16 19:15:03 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-16 19:15:04 INFO ptrade.live -     本地状态: LONG, 交易所仓位: FLAT, 挂单数: 0
+2026-05-16 19:15:04 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-16 19:15:04 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 04:00:00+00:00，本地 last=1778904000000
+2026-05-16 19:15:04 WARNING ptrade.live -     [DRY RUN] 强制处理当前 K 线，忽略 last_kline_ts 幂等保护。
+2026-05-16 19:15:04 INFO ptrade.live - [4] 运行策略引擎...
+2026-05-16 19:15:04 INFO ptrade.live -     - Close: 78401.9000
+2026-05-16 19:15:04 INFO ptrade.live -     - EMA: 80173.4211
+2026-05-16 19:15:04 INFO ptrade.live -     - ADX: 25.58
+2026-05-16 19:15:04 INFO ptrade.live -     - Signal: 0
+2026-05-16 19:15:04 INFO ptrade.live -     吊灯止损更新: 76047.3296 -> 76466.4870
+2026-05-16 19:15:04 INFO ptrade.live - [5] 周期运行完毕: updated_stop_order
+2026-05-16 19:16:38 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_live_state.db
+2026-05-16 19:16:40 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-16 19:16:41 INFO ptrade.live -     本地状态: FLAT, 交易所仓位: FLAT, 挂单数: 0
+2026-05-16 19:16:41 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-16 19:16:41 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 04:00:00+00:00，本地 last=0
+2026-05-16 19:16:41 INFO ptrade.live - [4] 运行策略引擎...
+2026-05-16 19:16:41 INFO ptrade.live -     - Close: 78401.9000
+2026-05-16 19:16:41 INFO ptrade.live -     - EMA: 80173.4211
+2026-05-16 19:16:41 INFO ptrade.live -     - ADX: 25.58
+2026-05-16 19:16:41 INFO ptrade.live -     - Signal: 0
+2026-05-16 19:16:41 INFO ptrade.live -     当前空仓且无信号。
+2026-05-16 19:16:41 INFO ptrade.live - [5] 周期运行完毕: flat_no_signal
+2026-05-16 19:18:11 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\live_state.db
+2026-05-17 09:52:49 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 09:52:54 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 09:52:58 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 09:53:06 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 09:53:09 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-17 09:53:10 INFO ptrade.live -     本地状态: FLAT, 交易所仓位: FLAT, 挂单数: 0
+2026-05-17 09:53:10 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-17 09:53:11 WARNING ptrade.live -     [DRY RUN] 强制覆盖最后一根信号为: 1
+2026-05-17 09:53:11 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 20:00:00+00:00，本地 last=0
+2026-05-17 09:53:11 INFO ptrade.live - [4] 运行策略引擎...
+2026-05-17 09:53:11 INFO ptrade.live -     - Close: 78013.4000
+2026-05-17 09:53:11 INFO ptrade.live -     - EMA: 79874.2211
+2026-05-17 09:53:11 INFO ptrade.live -     - ADX: 29.25
+2026-05-17 09:53:11 INFO ptrade.live -     - Signal: 1
+2026-05-17 09:53:11 ERROR ptrade.live - Live Runner 执行失败
+Traceback (most recent call last):
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\live_runner.py", line 404, in main
+    result = runner.run_once()
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\live_runner.py", line 120, in run_once
+    result = self._handle_flat_state(latest, latest_ts)
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\live_runner.py", line 196, in _handle_flat_state
+    order = self.broker.place_market_order(side=side, amount=quantity)
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\broker.py", line 195, in place_market_order
+    raw = self.exchange.create_order(
+        symbol=self.config.symbol,
+    ...<4 lines>...
+        params=params,
+    )
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\okx.py", line 3311, in create_order
+    response = self.privatePostTradeBatchOrders(request)
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\types.py", line 35, in unbound_method
+    return _self.request(self.path, self.api, self.method, params, config=self.config)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5436, in request
+    return self.fetch2(path, api, method, params, headers, body, config)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5432, in fetch2
+    raise e
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5420, in fetch2
+    return self.fetch(request['url'], request['method'], request['headers'], request['body'])
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 736, in fetch
+    self.handle_errors(http_status_code, http_status_text, url, method, headers, http_response, json_response, request_headers, request_body)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\okx.py", line 8547, in handle_errors
+    self.throw_exactly_matched_exception(self.exceptions['exact'], errorCode, feedback)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5838, in throw_exactly_matched_exception
+    raise exact[string](message)
+ccxt.base.errors.InsufficientFunds: okx {"code":"1","data":[{"clOrdId":"6b9ad766b55dBCDE0d094deb72c093d2","ordId":"","sCode":"51008","sMsg":"Order failed. Your available balance is insufficient. ","subCode":"","tag":"6b9ad766b55dBCDE","ts":"1778982791000"}],"inTime":"1778982790976163","msg":"All operations failed","outTime":"1778982791025188"}
+2026-05-17 09:53:20 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 09:53:23 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-17 09:53:23 INFO ptrade.live -     本地状态: FLAT, 交易所仓位: FLAT, 挂单数: 0
+2026-05-17 09:53:23 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-17 09:53:24 WARNING ptrade.live -     [DRY RUN] 强制覆盖最后一根信号为: 1
+2026-05-17 09:53:24 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 20:00:00+00:00，本地 last=0
+2026-05-17 09:53:24 INFO ptrade.live - [4] 运行策略引擎...
+2026-05-17 09:53:24 INFO ptrade.live -     - Close: 78013.4000
+2026-05-17 09:53:24 INFO ptrade.live -     - EMA: 79874.2211
+2026-05-17 09:53:24 INFO ptrade.live -     - ADX: 29.25
+2026-05-17 09:53:24 INFO ptrade.live -     - Signal: 1
+2026-05-17 09:53:24 ERROR ptrade.live - Live Runner 执行失败
+Traceback (most recent call last):
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\live_runner.py", line 404, in main
+    result = runner.run_once()
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\live_runner.py", line 120, in run_once
+    result = self._handle_flat_state(latest, latest_ts)
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\live_runner.py", line 196, in _handle_flat_state
+    order = self.broker.place_market_order(side=side, amount=quantity)
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\broker.py", line 195, in place_market_order
+    raw = self.exchange.create_order(
+        symbol=self.config.symbol,
+    ...<4 lines>...
+        params=params,
+    )
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\okx.py", line 3311, in create_order
+    response = self.privatePostTradeBatchOrders(request)
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\types.py", line 35, in unbound_method
+    return _self.request(self.path, self.api, self.method, params, config=self.config)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5436, in request
+    return self.fetch2(path, api, method, params, headers, body, config)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5432, in fetch2
+    raise e
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5420, in fetch2
+    return self.fetch(request['url'], request['method'], request['headers'], request['body'])
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 736, in fetch
+    self.handle_errors(http_status_code, http_status_text, url, method, headers, http_response, json_response, request_headers, request_body)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\okx.py", line 8547, in handle_errors
+    self.throw_exactly_matched_exception(self.exceptions['exact'], errorCode, feedback)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5838, in throw_exactly_matched_exception
+    raise exact[string](message)
+ccxt.base.errors.InsufficientFunds: okx {"code":"1","data":[{"clOrdId":"6b9ad766b55dBCDEf16929100afe85ad","ordId":"","sCode":"51008","sMsg":"Order failed. Your available balance is insufficient. ","subCode":"","tag":"6b9ad766b55dBCDE","ts":"1778982803546"}],"inTime":"1778982803522394","msg":"All operations failed","outTime":"1778982803571708"}
+2026-05-17 09:55:08 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 09:55:11 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-17 09:55:12 INFO ptrade.live -     本地状态: FLAT, 交易所仓位: LONG, 挂单数: 0
+2026-05-17 09:55:12 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-17 09:55:12 WARNING ptrade.live -     [DRY RUN] 强制覆盖最后一根信号为: 1
+2026-05-17 09:55:12 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 20:00:00+00:00，本地 last=0
+2026-05-17 09:55:12 INFO ptrade.live - [4] 运行策略引擎...
+2026-05-17 09:55:12 INFO ptrade.live -     - Close: 78013.4000
+2026-05-17 09:55:12 INFO ptrade.live -     - EMA: 79874.2211
+2026-05-17 09:55:12 INFO ptrade.live -     - ADX: 29.25
+2026-05-17 09:55:12 INFO ptrade.live -     - Signal: 1
+2026-05-17 09:55:13 ERROR ptrade.live - Live Runner 执行失败
+Traceback (most recent call last):
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\live_runner.py", line 404, in main
+    result = runner.run_once()
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\live_runner.py", line 120, in run_once
+    result = self._handle_flat_state(latest, latest_ts)
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\live_runner.py", line 199, in _handle_flat_state
+    stop_order = self.broker.place_stop_market_order(
+        side=stop_side,
+        amount=order.amount,
+        stop_price=stop_price,
+    )
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\broker.py", line 237, in place_stop_market_order
+    raw = self.exchange.create_order(
+        symbol=self.config.symbol,
+    ...<4 lines>...
+        params=params,
+    )
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\okx.py", line 3309, in create_order
+    response = self.privatePostTradeOrderAlgo(request)
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\types.py", line 35, in unbound_method
+    return _self.request(self.path, self.api, self.method, params, config=self.config)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5436, in request
+    return self.fetch2(path, api, method, params, headers, body, config)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5432, in fetch2
+    raise e
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5420, in fetch2
+    return self.fetch(request['url'], request['method'], request['headers'], request['body'])
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 736, in fetch
+    self.handle_errors(http_status_code, http_status_text, url, method, headers, http_response, json_response, request_headers, request_body)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\okx.py", line 8547, in handle_errors
+    self.throw_exactly_matched_exception(self.exceptions['exact'], errorCode, feedback)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5838, in throw_exactly_matched_exception
+    raise exact[string](message)
+ccxt.base.errors.InvalidOrder: okx {"code":"1","data":[{"algoClOrdId":"","algoId":"","clOrdId":"","sCode":"51205","sMsg":"Reduce Only is not available.","tag":"6b9ad766b55dBCDE"}],"msg":""}
+2026-05-17 10:03:48 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 10:03:51 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-17 10:03:52 INFO ptrade.live -     本地状态: FLAT, 交易所仓位: LONG, 挂单数: 0
+2026-05-17 10:03:52 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-17 10:03:54 WARNING ptrade.live -     [DRY RUN] 强制覆盖最后一根信号为: 1
+2026-05-17 10:03:54 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 20:00:00+00:00，本地 last=0
+2026-05-17 10:03:54 INFO ptrade.live - [4] 运行策略引擎...
+2026-05-17 10:03:54 INFO ptrade.live -     - Close: 78013.4000
+2026-05-17 10:03:54 INFO ptrade.live -     - EMA: 79874.2211
+2026-05-17 10:03:54 INFO ptrade.live -     - ADX: 29.25
+2026-05-17 10:03:54 INFO ptrade.live -     - Signal: 1
+2026-05-17 10:03:54 ERROR ptrade.live - Live Runner 执行失败
+Traceback (most recent call last):
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\live_runner.py", line 404, in main
+    result = runner.run_once()
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\live_runner.py", line 120, in run_once
+    result = self._handle_flat_state(latest, latest_ts)
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\live_runner.py", line 199, in _handle_flat_state
+    stop_order = self.broker.place_stop_market_order(
+        side=stop_side,
+        amount=order.amount,
+        stop_price=stop_price,
+    )
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\ptrade\live\broker.py", line 237, in place_stop_market_order
+    raw = self.exchange.create_order(
+        symbol=self.config.symbol,
+    ...<4 lines>...
+        params=params,
+    )
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\okx.py", line 3309, in create_order
+    response = self.privatePostTradeOrderAlgo(request)
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\types.py", line 35, in unbound_method
+    return _self.request(self.path, self.api, self.method, params, config=self.config)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5436, in request
+    return self.fetch2(path, api, method, params, headers, body, config)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5432, in fetch2
+    raise e
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5420, in fetch2
+    return self.fetch(request['url'], request['method'], request['headers'], request['body'])
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 736, in fetch
+    self.handle_errors(http_status_code, http_status_text, url, method, headers, http_response, json_response, request_headers, request_body)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\okx.py", line 8547, in handle_errors
+    self.throw_exactly_matched_exception(self.exceptions['exact'], errorCode, feedback)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Frank\Documents\CodeDevs\ptrade\venv\Lib\site-packages\ccxt\base\exchange.py", line 5838, in throw_exactly_matched_exception
+    raise exact[string](message)
+ccxt.base.errors.InvalidOrder: okx {"code":"1","data":[{"algoClOrdId":"","algoId":"","clOrdId":"","sCode":"51205","sMsg":"Reduce Only is not available.","tag":"6b9ad766b55dBCDE"}],"msg":""}
+2026-05-17 10:06:45 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\live_state.db
+2026-05-17 10:07:55 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\live_state.db
+2026-05-17 10:09:11 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 10:09:14 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-17 10:09:15 INFO ptrade.live -     本地状态: FLAT, 交易所仓位: LONG, 挂单数: 0
+2026-05-17 10:09:15 WARNING ptrade.live -     已接管交易所已有仓位: LONG size=1.00140595264。下一阶段将计算并挂载止损。
+2026-05-17 10:09:15 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-17 10:09:15 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 20:00:00+00:00，本地 last=0
+2026-05-17 10:09:15 INFO ptrade.live - [4] 运行策略引擎...
+2026-05-17 10:09:15 INFO ptrade.live -     - Close: 78013.4000
+2026-05-17 10:09:15 INFO ptrade.live -     - EMA: 79874.2211
+2026-05-17 10:09:15 INFO ptrade.live -     - ADX: 29.25
+2026-05-17 10:09:15 INFO ptrade.live -     - Signal: 0
+2026-05-17 10:09:16 INFO ptrade.live -     吊灯止损更新: 0.0000 -> 75668.7984
+2026-05-17 10:09:16 INFO ptrade.live - [5] 周期运行完毕: updated_stop_order
+2026-05-17 10:10:19 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 10:10:23 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-17 10:10:23 INFO ptrade.live -     本地状态: LONG, 交易所仓位: LONG, 挂单数: 0
+2026-05-17 10:10:24 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-17 10:10:24 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 20:00:00+00:00，本地 last=1778961600000
+2026-05-17 10:10:24 INFO ptrade.live - [4] 当前 K 线已处理，安全跳过。
+2026-05-17 10:11:21 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\live_state.db
+2026-05-17 10:11:53 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 10:11:56 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-17 10:11:57 INFO ptrade.live -     本地状态: LONG, 交易所仓位: LONG, 普通挂单数: 0, 条件单数: 2
+2026-05-17 10:11:57 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-17 10:11:58 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 20:00:00+00:00，本地 last=1778961600000
+2026-05-17 10:11:58 INFO ptrade.live - [4] 当前 K 线已处理，安全跳过。
+2026-05-17 10:13:47 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\live_state.db
+2026-05-17 10:14:13 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 10:14:16 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-17 10:14:17 INFO ptrade.live -     本地状态: LONG, 交易所仓位: LONG, 普通挂单数: 0, 条件单数: 2
+2026-05-17 10:14:17 WARNING ptrade.live -     已清理多余条件止损单: 3572921405412913152
+2026-05-17 10:14:17 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-17 10:14:18 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 20:00:00+00:00，本地 last=1778961600000
+2026-05-17 10:14:18 INFO ptrade.live - [4] 当前 K 线已处理，安全跳过。
+2026-05-17 10:14:50 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 10:14:52 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-17 10:14:53 INFO ptrade.live -     本地状态: LONG, 交易所仓位: LONG, 普通挂单数: 0, 条件单数: 1
+2026-05-17 10:14:53 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-17 10:14:54 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 20:00:00+00:00，本地 last=1778961600000
+2026-05-17 10:14:54 INFO ptrade.live - [4] 当前 K 线已处理，安全跳过。
+2026-05-17 10:15:22 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 10:15:25 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-17 10:15:25 INFO ptrade.live -     本地状态: LONG, 交易所仓位: LONG, 普通挂单数: 0, 条件单数: 1
+2026-05-17 10:15:25 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-17 10:15:26 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 20:00:00+00:00，本地 last=1778961600000
+2026-05-17 10:15:26 INFO ptrade.live - [4] 当前 K 线已处理，安全跳过。
+2026-05-17 10:16:01 INFO ptrade.live - [0] 启动 Live Runner (模式: LIVE) -> 状态库: C:\Users\Frank\Documents\CodeDevs\ptrade\demo_force_live_state.db
+2026-05-17 10:16:04 INFO ptrade.live - [1] 执行对账 (Reconciliation)...
+2026-05-17 10:16:04 INFO ptrade.live -     本地状态: LONG, 交易所仓位: LONG, 普通挂单数: 0, 条件单数: 1
+2026-05-17 10:16:04 INFO ptrade.live - [2] 行情预热: 拉取近 250 根 4h K 线 (BTC/USDT)
+2026-05-17 10:16:05 INFO ptrade.live - [3] 校验 last_kline_ts... 当前闭合 K线时间: 2026-05-16 20:00:00+00:00，本地 last=1778961600000
+2026-05-17 10:16:05 INFO ptrade.live - [4] 当前 K 线已处理，安全跳过。
